@@ -1,7 +1,7 @@
 Mechatronics Engineering senior building closed-loop **CAD/FEA automation**, **control systems**, and **electromechanical designs** bridging SOLIDWORKS, MATLAB/Simulink, and Python.
 
 - **[solidworks-ai-mcp](https://github.com/ugurtemur/solidworks-ai-mcp)** — Open-source MCP server with 49 live SOLIDWORKS 2025 CAD, assembly & FEA tools (`v0.5.1`, MIT).
-- **Active 2-Axis Gimbal Stabilization** *(TÜBİTAK)* — Fuzzy-logic pitch/roll control, SOLIDWORKS mechanical assembly & Simulink dynamics.
+- **Active 2-Axis Gimbal Stabilization** *(TÜBİTAK Project)* — Fuzzy-logic pitch/roll control, SOLIDWORKS mechanical assembly & Simulink dynamics.
 - **Smart Greenhouse Controller** *(Arduino)* — Autonomous sensor-driven irrigation/ventilation system with Bluetooth Android app.
 
 **Stack:** SOLIDWORKS 2025 (CSWA) · Simulation FEA · MATLAB/Simulink · Python (`FastMCP`, `pywin32`) · C/C++ · CODESYS · GitHub Actions  
