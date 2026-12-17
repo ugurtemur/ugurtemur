@@ -1,4 +1,4 @@
-Mechatronics Engineering senior building closed-loop **CAD/FEA automation**, **control systems**, and **electromechanical designs** bridging SOLIDWORKS, MATLAB/Simulink, and Python.
+Mechatronics Engineering junior building closed-loop **CAD/FEA automation**, **control systems**, and **electromechanical designs** bridging SOLIDWORKS, MATLAB/Simulink, and Python.
 
 - **[solidworks-ai-mcp](https://github.com/ugurtemur/solidworks-ai-mcp)** — Open-source MCP server with 49 live SOLIDWORKS 2025 CAD, assembly & FEA tools (`v0.5.1`, MIT).
 - **[Active 2-Axis Gimbal Stabilization](https://github.com/ugurtemur/active-2axis-gimbal-stabilization)** *(TÜBİTAK 2209-A)* — Fuzzy-logic Yaw/Pitch control, SOLIDWORKS `Beta_v1.0` assembly & Simulink dynamics.
